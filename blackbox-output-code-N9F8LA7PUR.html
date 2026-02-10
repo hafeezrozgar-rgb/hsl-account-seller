@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSL Account Seller</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>HSL Account Seller – PUBG Account Buy & Sell Platform</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="post-section">
+            <h2>Post Your PUBG ID</h2>
+            <form id="post-form">
+                <label for="id-name">ID Name:</label>
+                <input type="text" id="id-name" required>
+
+                <label for="level">Level:</label>
+                <input type="number" id="level" required>
+
+                <label for="skins">Skins:</label>
+                <textarea id="skins" placeholder="Describe skins"></textarea>
+
+                <label for="price">Price (in USD):</label>
+                <input type="number" id="price" required>
+
+                <label for="description">Description:</label>
+                <textarea id="description" placeholder="Additional details"></textarea>
+
+                <label for="screenshots">Screenshots:</label>
+                <input type="file" id="screenshots" multiple accept="image/*">
+
+                <button type="submit">Post Account</button>
+            </form>
+        </section>
+
+        <section id="filter-section">
+            <h2>Available PUBG Accounts</h2>
+            <div id="filters">
+                <label for="search-price">Filter by Price (max):</label>
+                <input type="number" id="search-price" placeholder="e.g., 50">
+
+                <label for="search-level">Filter by Level (min):</label>
+                <input type="number" id="search-level" placeholder="e.g., 50">
+
+                <button id="filter-btn">Apply Filter</button>
+            </div>
+        </section>
+
+        <section id="accounts-section">
+            <div id="accounts-grid">
+                <!-- Sample accounts will be loaded here -->
+            </div>
+        </section>
+
+        <footer>
+            <p>Disclaimer: HSL Account Seller is only a marketplace and is not affiliated with PUBG or Tencent.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
